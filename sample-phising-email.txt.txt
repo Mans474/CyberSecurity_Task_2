@@ -1,0 +1,11 @@
+
+From : support-paypal-security@mailverify-account.
+Subject : Urgent! Your Paypal account will be suspended
+Dear User,
+we noticed unusal activity in your Paypal Account.
+Your Account will be suspended within 24 hours unless you verify immediately.
+Click here to verify : 
+http://paypal-account-verificatin-login.com
+Failure to verify may result in permanent suspension.
+Thank you,
+Paypal Security Team

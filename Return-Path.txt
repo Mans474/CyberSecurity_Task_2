@@ -1,0 +1,18 @@
+Return-Path: <support-paypal-security@mailverify-account.com>
+Received: from mailverify-account.com (mailverify-account.com [192.0.2.45])
+        by mx.google.com with ESMTP id x7si123456qke.123.2026.06.03.22.45.01
+        for <user@example.com>;
+        Wed, 03 Jun 2026 22:45:01 -0700 (PDT)
+Received-SPF: Fail (google.com: domain of support-paypal-security@mailverify-account.com does not designate 192.0.2.45 as permitted sender) client-ip=192.0.2.45;
+Authentication-Results: mx.google.com;
+       spf=fail (google.com: domain of mailverify-account.com does not designate 192.0.2.45 as permitted sender) smtp.mailfrom=support-paypal-security@mailverify-account.com;
+       dkim=none (no signature);
+       dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=paypal.com
+Message-ID: <20260603224501.mailverify-account.com@support-paypal-security>
+Date: Wed, 03 Jun 2026 22:45:01 -0700
+From: support-paypal-security@mailverify-account.com
+Subject: Urgent! Your Paypal account will be suspended
+To: user@example.com
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit

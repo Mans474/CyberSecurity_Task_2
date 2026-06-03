@@ -1,0 +1,19 @@
+Phishing Email Header Analysis
+
+For this task, I analyzed the header of an email with the subject line **"Urgent! Your Paypal account will be suspended"** to determine whether it was legitimate or a phishing attempt.
+
+The first thing that stands out is the subject line itself. It creates a sense of urgency by warning the recipient that their PayPal account will be suspended. Attackers commonly use this technique to pressure users into acting quickly without carefully checking the authenticity of the message.
+
+When examining the sender information, I found that the email was sent from **[support-paypal-security@mailverify-account.com](mailto:support-paypal-security@mailverify-account.com)**. Although the sender name attempts to appear related to PayPal, the actual domain is **mailverify-account.com**, which is not an official PayPal domain. Legitimate PayPal emails are normally sent from domains owned and managed by PayPal. This discrepancy is a strong indicator of phishing.
+
+The SPF (Sender Policy Framework) check failed during analysis. The header indicated that the sending IP address was not authorized to send emails on behalf of the stated domain. SPF is used to verify that an email originates from an approved mail server, so a failed SPF check suggests that the sender may not be legitimate.
+
+Further analysis showed that no DKIM signature was present in the email header. DKIM is an authentication method that helps verify that an email has not been altered and was sent by an authorized source. The absence of a DKIM signature reduces confidence in the authenticity of the message.
+
+The DMARC check also failed because no DMARC record was found for the sending domain. DMARC works together with SPF and DKIM to help prevent email spoofing and phishing attacks. The lack of a DMARC policy is another sign that the sender may not be trustworthy.
+
+In addition to the authentication failures, the email attempts to impersonate PayPal while using a completely different domain. This is a common phishing technique designed to trick recipients into believing the message comes from a trusted organization.
+
+Based on the evidence gathered from the header analysis, I conclude that this email is a phishing email. The sender uses a suspicious domain, the SPF check failed, no DKIM signature was found, and DMARC validation was unsuccessful. Combined with the urgent language used in the subject line, these indicators strongly suggest that the email was created to deceive recipients and potentially steal sensitive information.
+
+Therefore, this email should not be trusted, and recipients should avoid clicking any links, opening attachments, or providing personal information in response to it.
